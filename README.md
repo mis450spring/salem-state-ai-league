@@ -16,7 +16,7 @@ This is a GitHub Pages-ready static website for the Salem State Artificial Intel
    - Branch: **main**
    - Folder: **/root**
 5. Click **Save**.
-6. Your site should publish at:
+6. Your site should publish at.:
 
 `https://YOUR-GITHUB-USERNAME.github.io/salem-state-ai-league/`
 
